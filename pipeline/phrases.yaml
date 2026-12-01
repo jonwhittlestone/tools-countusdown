@@ -1,4 +1,6 @@
-# What the voices say. {minutes} is the number, {unit} is "minute" or "minutes".
+# What the voices say. Generic since onoffapi Feature 15 (2026-12-01): the screen-time app
+# uses them for any countdown lock, whatever its purpose.
+# {minutes} is the number, {unit} is "minute" or "minutes".
 # Tiers follow the design doc (Q10): gentle > 10 min, nudge 6-10, firm <= 5.
 # Firmness comes from wording only; every clip is loudness-normalised to the same level.
 
@@ -11,24 +13,24 @@ minutes:
 
 tiers:
   gentle:
-    - "Everyone, we leave in {minutes} {unit}."
-    - "{minutes} {unit} until we go. Nice and steady."
-    - "Just so you know, we're leaving in {minutes} {unit}."
+    - "{minutes} {unit} to go."
+    - "{minutes} {unit} left. Nice and steady."
+    - "Just so you know, there are {minutes} {unit} left."
   nudge:
-    - "{minutes} {unit}. Soon time to go, so we get there on time."
     - "{minutes} {unit} left. Time to start getting ready."
-    - "In {minutes} {unit} we head out. Shoes and coats soon, please."
+    - "{minutes} {unit} to go. Start wrapping up, please."
+    - "Only {minutes} {unit} left now."
   firm:
-    - "In {minutes} {unit} we must leave, or we will be late."
-    - "{minutes} {unit}. Shoes on, coats on, everyone."
-    - "Only {minutes} {unit} left. Let's get to the door."
+    - "{minutes} {unit} left. Let's be ready, everyone."
+    - "Just {minutes} {unit} to go now."
+    - "Only {minutes} {unit} left. Time to finish up."
 
 target:
-  - "It's time to leave now. Shoes on, coats on, out we go."
-  - "Time to go, everyone. Let's head out the door."
-  - "That's the time. Let's leave now, please."
+  - "That's the time. Time's up."
+  - "Time's up, everyone."
+  - "That's it. The time is up now."
 
 late:
-  - "We are now late. Please go straight to the door."
-  - "We're running late now. Out the door, everyone."
-  - "It's past time. Let's leave right now, please."
+  - "We're past the time now. Let's move, please."
+  - "Time's up already. Let's get going, everyone."
+  - "We're running late now. Straight away, please."

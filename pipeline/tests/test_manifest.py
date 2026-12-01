@@ -27,8 +27,8 @@ def test_every_variant_minute_and_voice_is_enumerated():
 
 def test_text_fills_in_minutes_with_singular_unit():
     clips = {c.key: c for c in build_manifest(PHRASES, VOICES)}
-    assert clips["minutes_firm_0_01_emma"].text == "In 1 minute we must leave, or we will be late."
-    assert clips["minutes_gentle_0_30_emma"].text == "Everyone, we leave in 30 minutes."
+    assert clips["minutes_firm_0_01_emma"].text == "1 minute left. Let's be ready, everyone."
+    assert clips["minutes_gentle_0_30_emma"].text == "30 minutes to go."
     assert "{" not in clips["target_0_emma"].text
 
 
