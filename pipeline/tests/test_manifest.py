@@ -43,3 +43,9 @@ def test_verify_score_is_order_insensitive_and_reads_numbers():
 
     assert score("In 5 minutes we must leave.", "In five minutes, we must leave!") == 1.0
     assert score("Everyone, we leave in 30 minutes.", "Everyone we leave in minutes") < 1.0
+
+
+def test_every_voice_is_british_english():
+    # Jon, 2026-12-01: voices from England, not American. Kokoro's British voices are bf_/bm_.
+    for v in VOICES:
+        assert v["engine"] == "kokoro" and v["voice"][:3] in ("bf_", "bm_"), v
